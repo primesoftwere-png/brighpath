@@ -1,0 +1,9 @@
+export const courses=[
+{id:1,title:'JEE Main + Advanced',category:'Engineering',duration:'12 months',mode:'Classroom + Online',price:48000,tag:'Most popular',desc:'Concept-first preparation, weekly tests and personal mentoring.',image:'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=1000&q=85'},
+{id:2,title:'NEET Complete Program',category:'Medical',duration:'12 months',mode:'Classroom',price:52000,tag:'Top results',desc:'Biology, Physics and Chemistry with structured revision plans.',image:'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85'},
+{id:3,title:'Class 11–12 Science',category:'School',duration:'Academic year',mode:'Classroom',price:36000,tag:'Strong foundation',desc:'Board-focused learning with practicals, doubt sessions and tests.',image:'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85'},
+{id:4,title:'Foundation Classes 8–10',category:'School',duration:'10 months',mode:'Classroom + Online',price:24000,tag:'Build confidence',desc:'Maths and Science fundamentals taught through engaging practice.',image:'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=85'},
+{id:5,title:'GUJCET Preparation',category:'Engineering',duration:'6 months',mode:'Hybrid',price:18000,tag:'Focused prep',desc:'Targeted practice, mock exams and exam strategy sessions.',image:'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=85'},
+{id:6,title:'NEET Repeater Batch',category:'Medical',duration:'10 months',mode:'Classroom',price:44000,tag:'Personal guidance',desc:'A focused repeat-year plan with progress tracking and mentoring.',image:'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1000&q=85'}
+];
+export const money=n=>'₹'+Number(n).toLocaleString('en-IN');
